@@ -9,3 +9,6 @@
 * A pessoa que possui certificado em medicina poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga;
 * Ao receber 
 
+
+## Distant Help
+
