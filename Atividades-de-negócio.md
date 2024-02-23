@@ -1,3 +1,11 @@
-## Cliente
-* O cliente cria um usuário e senha no site ou aplicativo;
-* Teste
+## Paciente
+* O cliente cria um cadastro, informando seu nome, senha e telefone para acessar o site ou aplicativo;
+* Cada usuário receberá um ID, para sua identificação futura;
+* A pessoa pode marcar os dias em que o médico fará a visita através de um calendário no aplicativo ou de urgência onde o médico será requisitado instantaneamente;
+* O paciente pode solicitar o cancelamento do serviço, assim como mudança de datas e horários para as consultas;
+* O usuário tem a possibilidade de pagar o serviço ao final da consulta automaticamente ou pagar no final do mês;
+
+## Médico
+* A pessoa que possui certificado em medicina poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga;
+* Ao receber 
+
