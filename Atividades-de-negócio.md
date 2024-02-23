@@ -8,7 +8,9 @@
 ## Médico
 * A pessoa que possui certificado em medicina poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga, assim como a disponibilidade para chamada de urgência;
 * Ao criar a conta com dados como endereço, horários e datas livres, área de operação, etc, receberá um ID;
-* Ao entrar na plataforma
+* Ao entrar na plataforma o profissional terá uma gama de perfis de pacientes, assim como suas necessidades e datas requeridas;
+* Ao selecionar o paciente, o profissional poderá falar com o paciente, por meio de um chat;
+* Após realizar o serviço, o médico poderá avaliar a situação/paciente e receberá o pagamento de acordo com a data definida pelo paciente;
 
 
 ## Distant Help
