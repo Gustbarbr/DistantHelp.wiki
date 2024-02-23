@@ -11,4 +11,6 @@
 
 
 ## Distant Help
+* Oferece um catálogo de preço de médicos, onde os que estão a mais tempo na profissão podem cobrar um valor maior em relação aos que entraram recentemente;
+* Possui um sistema de calendário onde é separado por ID de cada paciente os dias e horários de cada consulta;
 
