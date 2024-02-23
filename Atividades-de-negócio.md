@@ -7,7 +7,8 @@
 
 ## Médico
 * A pessoa que possui certificado em medicina poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga, assim como a disponibilidade para chamada de urgência;
-* Ao 
+* Ao criar a conta com dados como endereço, horários e datas livres, área de operação, etc, receberá um ID;
+* Ao entrar na plataforma
 
 
 ## Distant Help
