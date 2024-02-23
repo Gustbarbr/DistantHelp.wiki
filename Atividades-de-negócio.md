@@ -6,8 +6,8 @@
 * O usuário tem a possibilidade de pagar o serviço ao final da consulta automaticamente ou pagar no final do mês;
 
 ## Médico
-* A pessoa que possui certificado em medicina poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga;
-* Ao receber 
+* A pessoa que possui certificado em medicina poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga, assim como a disponibilidade para chamada de urgência;
+* Ao 
 
 
 ## Distant Help
