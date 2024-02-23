@@ -1,3 +1,3 @@
 ## Cliente
-[+] O cliente cria um usuário e senha no site ou aplicativo;
+[+] O cliente cria um usuário e senha no site ou aplicativo;\n
 [+]
