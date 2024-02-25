@@ -1,16 +1,18 @@
 ## Paciente
 * O cliente cria um cadastro, informando seu nome, senha e telefone para acessar o site ou aplicativo;
+* Após o cadastro, o usuário poderá adicionar informações, como a situação do paciente (caso seja uma outra pessoa da família), horários que deseja ser atendido;
 * Cada usuário receberá um ID, para sua identificação futura;
 * A pessoa pode marcar os dias em que o médico fará a visita através de um calendário no aplicativo ou de urgência onde o médico será requisitado instantaneamente;
 * O paciente pode solicitar o cancelamento do serviço, assim como mudança de datas e horários para as consultas;
 * O usuário tem a possibilidade de pagar o serviço ao final da consulta automaticamente ou pagar no final do mês;
+* Após a consulta, o paciente tem a capacidade de avaliar o serviço prestado pelo profissional da saúde;
 
 ## Médico
-* A pessoa que possui certificado em medicina poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga, assim como a disponibilidade para chamada de urgência;
+* A pessoa que possui certificado em medicina ou que confirme que esteja estudando, poderá se cadastrar no serviço para atender pacientes de forma voluntária ou paga, assim como a disponibilidade para chamada de urgência;
 * Ao criar a conta com dados como endereço, horários e datas livres, área de operação, etc, receberá um ID;
 * Ao entrar na plataforma o profissional terá uma gama de perfis de pacientes, assim como suas necessidades e datas requeridas;
-* Ao selecionar o paciente, o profissional poderá falar com o paciente, por meio de um chat;
-* Após realizar o serviço, o médico poderá avaliar a situação/paciente e receberá o pagamento de acordo com a data definida pelo paciente;
+* Ao selecionar o paciente, o profissional poderá falar com o paciente por meio de um chat;
+* Após realizar o serviço, o médico poderá avaliar a situação/paciente e receberá o pagamento de acordo com a data definida pelo paciente, assim como receitar remédios e métodos de recuperação;
 
 
 ## Distant Help
