@@ -1,6 +1,5 @@
 
-![distant](https://github.com/Gustbarbr/DistantHelp/assets/114040568/4875c123-74b5-42e4-96a4-d7505cedf2ad)
-
+![distantfundo](https://github.com/Gustbarbr/DistantHelp/assets/114040568/faa1f25d-73b6-4579-b485-7fcff9c119f8)
 
 Um aplicativo e serviço telefônico que possui um sistema de serviço médico presencial, que pode ser tanto voluntário quanto pago,
 onde as pessoas que não podem pagar podem optar pelo serviço voluntariado, onde médicos que se inscreveram
