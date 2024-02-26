@@ -1,10 +1,9 @@
 ![distantfundo](https://github.com/Gustbarbr/DistantHelp/assets/114040568/69299abb-b3af-4de8-858a-a5f955471ed9)
 
-Um aplicativo e serviço telefônico que possui um sistema de serviço médico presencial, que pode ser tanto voluntário quanto pago,
-onde as pessoas que não podem pagar podem optar pelo serviço voluntariado, onde médicos que se inscreveram
-nesse tipo de serviço vão até a casa da pessoa.
-Os médicos são formados e estagiários.
-Existe um sistema de calendário onde a pessoa pode marcar os dias de visita do médico.
+Um aplicativo e serviço telefônico que conecta médicos e pacientes a distância, possuindo um sistema
+de serviço pago e voluntariado para os médicos, sendo que os mesmos podem ser desde profissionais 
+antigos na área até estagiários. Caso necessário ele também possui um sistema de calendário,
+onde o médico visita o paciente regularmente nos dias definidos nesse mesmo calendário.
 
 ## Integrantes
 * Lucas Rezende (24.122.028-4);
