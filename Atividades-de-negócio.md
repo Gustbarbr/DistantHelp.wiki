@@ -20,4 +20,5 @@
 * Possui um sistema de calendário onde é separado por ID de cada paciente os dias e horários de cada consulta;
 * Mostra a avaliação de cada médico e cliente;
 * Mantém cadastrado e atualizado o perfil de cada usuário;
-* Fornece a opcção de reclamação e denúncia caso necessário, e de fácil acesso;
+* Fornece a opção de reclamação e denúncia caso necessário, e de fácil acesso;
+* Após o cliente achar um profissional da saúde que atenda seus requisitos, um chat será iniciado caso necessário;
