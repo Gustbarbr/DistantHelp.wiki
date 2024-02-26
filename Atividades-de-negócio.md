@@ -22,3 +22,5 @@
 * Mantém cadastrado e atualizado o perfil de cada usuário;
 * Fornece a opção de reclamação e denúncia caso necessário, e de fácil acesso;
 * Após o cliente achar um profissional da saúde que atenda seus requisitos, um chat será iniciado caso necessário;
+* Recebe o pagamento do cliente e transfere para a conta do médico.
+* Caso o pagamento seja feito de maneira presencial com dinheiro, tanto o médico quanto o paciente devem fazer a assinatura em um contrato eletrônico que diz que ambas as partes comprovam que o pagamento foi feito.
