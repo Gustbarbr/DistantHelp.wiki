@@ -1,5 +1,15 @@
 ## Processo de atendimento e consulta
 ![Fluxograma DistantHelp drawio](https://github.com/Gustbarbr/DistantHelp/assets/100044322/0e2df299-6a36-438a-a5ed-b89f26551db7)
+* Caso o paciente não possua uma conta ele é levado a área de cadastro;
+* Com a conta feita o paciente pode solicitar o atendimento médico.
+* O Distant Help recebe as informações de saúde do paciente, levando em consideração cirurgias, histórico familiar e doenças recentes;
+* Durante a triagem os pacientes são separados de acordo com seus dados de saúde;
+* O aplicativo separa os médicos de acordo com suas especificações;
+* Após fazer a triagem o aplicativo encaminha um médico para um paciente;
+* O paciente informa as datas e horários disponíveis, assim como também confirma seu endereço mais uma vez;
+* O médico informa se há possibilidade de atendimento;
+* Caso afirmativo o médico vai até o paciente;
+* Distant Help finaliza a sessão;
 
 ## Processo de urgência
 ![urgencia](https://github.com/Gustbarbr/DistantHelp/assets/137547995/042c7fa9-4542-4a65-9b33-343a4271a585)
