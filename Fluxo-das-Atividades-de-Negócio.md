@@ -3,11 +3,11 @@
 
 ## Processo de urgência
 ![urgencia](https://github.com/Gustbarbr/DistantHelp/assets/137547995/042c7fa9-4542-4a65-9b33-343a4271a585)
-* Paciente ou alguém próximo pressiona o botão de emergência
-* O Distant Help obtém a localização (automaticamente) e situação do paciente
-* O Distant Help entra em contato com o Serviço de atendimento móvel de urgência (SAMU), repassando de forma clara a situação e localização do paciente
-* Com as informações, o SAMU se dirige ao local para socorrer o paciente
-* Distant Help finaliza a sessão
+* Paciente ou alguém próximo pressiona o botão de emergência;
+* O Distant Help obtém a localização (automaticamente) e situação do paciente;
+* O Distant Help entra em contato com o Serviço de atendimento móvel de urgência (SAMU), repassando de forma clara a situação e localização do paciente;
+* Com as informações, o SAMU se dirige ao local para socorrer o paciente;
+* Distant Help finaliza a sessão;
 
 
 ## Processo de Pagamento
