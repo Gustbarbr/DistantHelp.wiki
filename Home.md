@@ -4,6 +4,7 @@ Um aplicativo e serviço telefônico que conecta médicos e pacientes a distânc
 de serviço pago e voluntariado para os médicos, sendo que os mesmos podem ser desde profissionais 
 antigos na área até estagiários. Caso necessário ele também possui um sistema de calendário,
 onde o médico visita o paciente regularmente nos dias definidos nesse mesmo calendário.
+Além de contar com um serviço de urgência, onde um botão pressionado permitirá que o Serviço de Atendimento Móvel de Urgência (SAMU) seja chamado, porém, com suas informações pessoais, como a localidade, facilitando o processo de resgate.
 
 ## Integrantes
 * Lucas Rezende (24.122.028-4);
