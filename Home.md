@@ -1,6 +1,6 @@
 ![distantfundo](https://github.com/Gustbarbr/DistantHelp/assets/114040568/69299abb-b3af-4de8-858a-a5f955471ed9)
 
-Um aplicativo e serviço telefônico que conecta médicos e pacientes a distância, possuindo um sistema
+Somos um serviço que conecta médicos e pacientes a distância, possuindo um sistema
 de serviço pago e voluntariado para os médicos, sendo que os mesmos podem ser desde profissionais 
 antigos na área até estagiários. Caso necessário ele também possui um sistema de calendário,
 onde o médico visita o paciente regularmente nos dias definidos nesse mesmo calendário.
