@@ -1,6 +1,6 @@
 ## Paciente
 * Cadastrar:
-Entrada: Nome, senha, data de nascimento, CPF, telefone e endereço.
+-Entrada: Nome, senha, data de nascimento, CPF, telefone e endereço.
 Saída: ID.
 * Login:
 Entrada: usuário ou ID e senha.
