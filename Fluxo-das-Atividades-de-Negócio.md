@@ -1,5 +1,5 @@
 ## Processo de atendimento e consulta
-![Fluxograma DistantHelp drawio](https://github.com/Gustbarbr/DistantHelp/assets/100044322/0e2df299-6a36-438a-a5ed-b89f26551db7)
+![Fluxograma DistantHelp drawio (1)](https://github.com/Gustbarbr/DistantHelp/assets/100044322/bfda67fd-5f99-42ac-a98e-e9bed598e6d6)
 
 ## Processo de urgência
 ![urgencia](https://github.com/Gustbarbr/DistantHelp/assets/137547995/042c7fa9-4542-4a65-9b33-343a4271a585)
