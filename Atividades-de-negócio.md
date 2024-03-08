@@ -6,6 +6,8 @@ Saída: ID.
 Entrada: Sintomas atuais, histórico de cirurgias e histórico de doenças na família.
 * Informar período disponível:
 Entrada: Informar datas e horários disponíveis e confirmar o local.
+* Realizar chamada de urgência:
+Entrada: Localização, breve descrição do ocorrido
 
 ## Médico
 * Cadastrar:
