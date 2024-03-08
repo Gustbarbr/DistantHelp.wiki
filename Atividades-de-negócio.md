@@ -1,10 +1,9 @@
 ## Paciente
 * Cadastrar:
-> Entrada: Nome, senha, data de nascimento, CPF, telefone e endereço.
-> Saída: ID.
+> Entrada: Nome, senha, data de nascimento, CPF, telefone e endereço. | Saída: ID.
 * Login:
 > Entrada: usuário ou ID e senha.
-*Logout
+* Logout
 * Solicitar consulta médica:
 > Entrada: Sintomas atuais, histórico de cirurgias e histórico de doenças na família.
 * Informar período disponível:
@@ -12,15 +11,13 @@
 * Realizar chamada de urgência:
 > Entrada: Localização, breve descrição do ocorrido.
 * Abrir aba de pagamento:
-Entrada: informações de login.
+> Entrada: informações de login.
 * Pagamento por boleto:
-Entrada: boleto.
-Saída: dinheiro.
+> Entrada: boleto. | Saída: dinheiro.
 * Avaliar médico
-Entrada: Texto de avaliação
+> Entrada: Texto de avaliação.
 * Denunciar médico
-Entrada: Texto justificando denuncia
-Saída: Denuncia enviada para administradores
+> Entrada: Texto justificando denuncia. | Saída: Denuncia enviada para administradores.
 
 
 
