@@ -23,23 +23,22 @@
 
 ## Médico
 * Cadastrar:
-Entrada: Nome, senha, CPF, data de nascimento, telefone, endereço e certificado.
+> Entrada: Nome, senha, CPF, data de nascimento, telefone, endereço e certificado.
 * Login:
-Entrada: usuário e senha.
+> Entrada: usuário e senha.
 * Logout
 * Consultar agenda:
-Entrada: Informar dias e horários disponíveis.
+> Entrada: Informar dias e horários disponíveis.
 * Confirmar possibilidade do atendimento:
-Entrada: Confirmar disponibilidade para ir ao local no período marcado.
+> Entrada: Confirmar disponibilidade para ir ao local no período marcado.
 * Abrir a aba de pagamento:
-Entrada: informações de login.
+> Entrada: informações de login.
 * Recebimento do dinheiro:
-Entrada: dinheiro distribuído pelo Distant Help.
-* Avaliar paciente
-Entrada: Texto de avaliação
-* Denunciar paciente
-Entrada: Texto justificando denuncia
-Saída: Denuncia enviada para administradores
+> Entrada: dinheiro distribuído pelo Distant Help.
+* Avaliar paciente:
+> Entrada: Texto de avaliação.
+* Denunciar paciente:
+> Entrada: Texto justificando denuncia. | Saída: Denuncia enviada para administradores
 
 
 
