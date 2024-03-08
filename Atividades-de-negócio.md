@@ -12,10 +12,18 @@ Entrada: Localização, breve descrição do ocorrido
 ## Médico
 * Cadastrar:
 Entrada: Nome, senha, CPF, data de nascimento, telefone, endereço e certificado.
+* Login:
+Entrada: usuário e senha.
+* Logout
 * Consultar agenda:
 Entrada: Informar dias e horários disponíveis.
 * Confirmar possibilidade do atendimento:
 Entrada: Confirmar disponibilidade para ir ao local no período marcado.
+* Abrir a aba de pagamento:
+Entrada: informações de login.
+* Recebimento do dinheiro:
+Entrada: dinheiro distribuído pelo Distant Help.
+
 
 ## Distant Help
 * Registra as informações:
@@ -31,3 +39,17 @@ Entrada médico: Confirmar disponibilidade para ir ao local no período marcado.
 Entrada paciente: Informar datas e horários disponíveis e confirmar o local.
 Saída médico: Informações do paciente.
 Saída paciente: Informações do médico.
+* Buscar usuário:
+Entrada médico: informações de login do médico.
+Entrada paciente: informações de login do paciente.
+* Realizar pagamento automático:
+Entrada: dinheiro do paciente.
+Saída: dinheiro.
+* Realizar pagamento por boleto:
+Saída: envia o boleto ao paciente.
+* Receber dinheiro:
+Entrada: dinheiro a partir do boleto pago pelo paciente.
+Saída: dinheiro.
+* Enviar o dinheiro ao médico:
+Entrada: dinheiro
+Saída: dinheiro destinado ao médico.
