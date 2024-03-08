@@ -16,6 +16,11 @@ Entrada: informações de login.
 * Pagamento por boleto:
 Entrada: boleto.
 Saída: dinheiro.
+* Avaliar médico
+Entrada: Texto de avaliação
+* Denunciar médico
+Entrada: Texto justificando denuncia
+Saída: Denuncia enviada para administradores
 
 
 
@@ -33,6 +38,12 @@ Entrada: Confirmar disponibilidade para ir ao local no período marcado.
 Entrada: informações de login.
 * Recebimento do dinheiro:
 Entrada: dinheiro distribuído pelo Distant Help.
+* Avaliar paciente
+Entrada: Texto de avaliação
+* Denunciar paciente
+Entrada: Texto justificando denuncia
+Saída: Denuncia enviada para administradores
+
 
 
 ## Distant Help
@@ -63,3 +74,5 @@ Saída: dinheiro.
 * Enviar o dinheiro ao médico:
 Entrada: dinheiro
 Saída: dinheiro destinado ao médico.
+* Adicionar avaliações nos perfis:
+Entrada: Texto de avaliação
