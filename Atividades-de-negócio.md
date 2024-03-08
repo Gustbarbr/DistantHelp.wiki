@@ -2,12 +2,22 @@
 * Cadastrar:
 Entrada: Nome, senha, data de nascimento, CPF, telefone e endereço.
 Saída: ID.
+* Login:
+Entrada: usuário ou ID e senha.
+*Logout
 * Solicitar consulta médica:
 Entrada: Sintomas atuais, histórico de cirurgias e histórico de doenças na família.
 * Informar período disponível:
 Entrada: Informar datas e horários disponíveis e confirmar o local.
 * Realizar chamada de urgência:
-Entrada: Localização, breve descrição do ocorrido
+Entrada: Localização, breve descrição do ocorrido.
+* Abrir aba de pagamento:
+Entrada: informações de login.
+* Pagamento por boleto:
+Entrada: boleto.
+Saída: dinheiro.
+
+
 
 ## Médico
 * Cadastrar:
