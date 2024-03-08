@@ -9,10 +9,3 @@
 
 ## Processo de avaliação
 ![Fluxograma_avaliacoes drawio](https://github.com/Gustbarbr/DistantHelp/assets/137547995/d7c8b1c0-a6cc-4a0f-a2d6-94c87003b4d5)
-* Após um atendimento, tanto o médico quanto o paciente tem a opção de avaliar e/ou denunciar um ao outro
-* A avaliação pode ser dada por uma nota de 0 a 5 estrelas e/ou um comentário
-* Os comentários serão salvos nos perfis um do outro
-* A nota em estrelas é dada por uma média de todas as notas dadas
-* A opção de denuncia deve ser usada quando o paciente julgar uma má conduta do médico ou vice versa
-* A opção de denuncia deve obrigatoriamente ser acompanhada de um comentário explicando o ocorrido
-* A denuncia é enviada para os administradores da empesa para análise
