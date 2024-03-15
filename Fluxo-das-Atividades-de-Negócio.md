@@ -1,4 +1,4 @@
-## Processo de atendimento e consulta
+## Processo de agendamento de consulta
 ![Fluxograma DistantHelp drawio (1)](https://github.com/Gustbarbr/DistantHelp/assets/100044322/bfda67fd-5f99-42ac-a98e-e9bed598e6d6)
 
 ## Processo de urgência
