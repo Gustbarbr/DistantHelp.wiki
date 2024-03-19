@@ -4,7 +4,7 @@
 imagem vai aqui
 > Lucas Rezende
 
-![image](https://github.com/Gustbarbr/DistantHelp/assets/100044322/3f48214c-258b-466b-97d3-f13181683c2d)
+![prototipoengsof_3_1](https://github.com/Gustbarbr/DistantHelp/assets/114040568/b347df42-e929-46c8-93c2-9ae5f8d884b4)
 > Gustavo Gomes Barbosa
 
 imagem vai aqui
