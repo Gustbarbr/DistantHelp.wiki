@@ -8,4 +8,4 @@
 ![ProcessoDePagamento drawio (1)](https://github.com/Gustbarbr/DistantHelp/assets/114040568/f12b7075-6dfa-4329-b2bf-9be50511fce4)
 
 ## Processo de avaliação
-![Fluxograma_avaliacoes drawio](https://github.com/Gustbarbr/DistantHelp/assets/137547995/d7c8b1c0-a6cc-4a0f-a2d6-94c87003b4d5)
+![Fluxograma_avaliacoes2 0 drawio](https://github.com/Gustbarbr/DistantHelp/assets/161084950/6323c296-f7fe-4d16-9a05-239128cd7995)
