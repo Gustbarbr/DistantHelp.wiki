@@ -19,10 +19,10 @@
 * RNF_13 = O sistema terá um Banco de Dados capaz de armazenar os dados pessoais, tanto de pacientes quanto de médicos.
 
 ## Stakeholders:
-*Médicos buscando fonte de renda e/ou experiência.
-*Pacientes em busca atendimento na própria residência.
-*Pessoas de baixa renda procurando por atendimentos a baixo custo.
-*O SAMU, cujo atendimento pode ser agilizado.
-*Hospitais, que se tornarão concorrência devido à disputa por pacientes e médicos.
-*Técnicos de informática que serão responsáveis pela manutenção dos servidores e a segurança dos dados.
-*Farmácias buscando parcerias para alavancar vendas.
+* Médicos buscando fonte de renda e/ou experiência;
+* Pacientes em busca atendimento na própria residência;
+* Pessoas de baixa renda procurando por atendimentos a baixo custo;
+* O SAMU, cujo atendimento pode ser agilizado;
+* Hospitais, que se tornarão concorrência devido à disputa por pacientes e médicos;
+* Técnicos de informática que serão responsáveis pela manutenção dos servidores e a segurança dos dados;
+* Farmácias buscando parcerias para alavancar vendas.
