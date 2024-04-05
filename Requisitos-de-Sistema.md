@@ -14,5 +14,8 @@
 * RNF_10 = O sistema deve fazer a requisição ao banco para o débito automático, caso o cliente escolha realizar o pagamento de forma automática;<br>
 
 >### Requisitos Não Funcionais de Restrição de Técnica:
+* RNF_11 = O sistema deverá manter a segurança de seus usuários, por meio de autenticação que consiste de usuário/ID e senha;
+* RNF_12 = A linguagem de programação utilizada para fazer o sistema será Python;
+* RNF_13 = O sistema terá um Banco de Dados capaz de armazenar os dados pessoais, tanto de pacientes quanto de médicos.
 
 ## Stakeholders:
