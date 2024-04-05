@@ -1,4 +1,26 @@
 ## Requisitos Funcionais:
+* RN1 = Cadastrar:
+O sistema deve permitir o cadastro dos usuários, requisitando nome, CPF, endereço, informações bancárias, email e senha
+* RN2 = Requisitar informações Paciente:
+Após cadastrar, deve ser requisitado informações sobre o usuário, no caso do paciente, histórico médico, se toma medicamentos, gênero, idade, peso, altura
+* RN3 = Requisitar informações Médico:
+Após cadastrar, deve ser requisitado informações sobre o usuário, no caso do médico, certificados de formação acadêmica, área de atuação, datas e horários de disponibilidade para realizar consultas e chamadas de emergência
+* RN4 = Fazer log-in:
+Usuários já cadastrados devem poder logar em sua conta independente do dispositivo
+* RN5 = Agendar consulta:
+Pacientes cadastrados devem poder solicitar uma consulta com um médico, dando detalhes sobre o motivo
+* RN6 = Aceitar consulta (Médico)
+O software seleciona o médico mais adequado para realizar a chamada podendo aceitar ou recusar a consulta, caso recuse, o software solicita outro médico
+* RN7 = Chamada de emergência (Paciente):
+O paciente pode fazer uma chamada de emergência direta para o SAMU, caso haja um usuário médico próximo do local da chamada, também será notificado
+* RN8 = Avaliar paciente:
+Após uma consulta, o médico pode avaliar o paciente, a avaliação é salva no perfil do paciente e pode ser vista por outros médicos
+* RN9 = Avaliar médico
+Após uma consulta, o paciente pode avaliar o médico, a avaliação é salva no perfil do médico e pode ser vista por outros pacientes
+* RN10 = Denúnciar médico
+Após uma consulta, o paciente pode denunciar o médico para os administradores, requisitando um texto de justificativa com o relato
+* RN11 = Denunciar paciente
+Após uma consulta, o médico pode denunciar o paciente para os administradores, requisitando um texto de justificativa com o relato
 
 ## Requisitos Não Funcionais:
 >### Requisitos Não Funcionais de Qualidade:
