@@ -2,7 +2,7 @@
 
 ## Requisitos Não Funcionais:
 >### Requisitos Não Funcionais de Qualidade:
-RNF_01 = O sistema deverá ser intuitivo, tanto para médicos, quanto para pacientes e Stakeholders em geral;
+RNF_01 = O sistema deverá ser intuitivo, tanto para médicos, quanto para pacientes e Stakeholders em geral;<br>
 RNF_02 = O sistema deve responder prontamente as ações do usuário, com no máximo 3 segundos de resposta;
 RNF_03 = O sistema deverá pesquisar sobre a veracidade dos diplomas enviados pelos(as) médicos(as);
 RNF_04 = O sistema deve operar 24 horas por dia e 7 dias por semana;
