@@ -1,25 +1,25 @@
 ## Requisitos Funcionais:
-* RF1 = Cadastrar:
+* RF_01 = Cadastrar:
 O sistema deve permitir o cadastro dos usuários, requisitando nome, CPF, endereço, informações bancárias, email e senha
-* RF2 = Requisitar informações Paciente:
+* RF_02 = Requisitar informações Paciente:
 Após cadastrar, deve ser requisitado informações sobre o usuário, no caso do paciente, histórico médico, se toma medicamentos, gênero, idade, peso, altura
-* RF3 = Requisitar informações Médico:
+* RF_03 = Requisitar informações Médico:
 Após cadastrar, deve ser requisitado informações sobre o usuário, no caso do médico, certificados de formação acadêmica, área de atuação, datas e horários de disponibilidade para realizar consultas e chamadas de emergência
-* RF4 = Fazer log-in:
+* RF_04 = Fazer log-in:
 Usuários já cadastrados devem poder logar em sua conta independente do dispositivo
-* RF5 = Agendar consulta:
+* RF_05 = Agendar consulta:
 Pacientes cadastrados devem poder solicitar uma consulta com um médico, dando detalhes sobre o motivo
-* RF6 = Aceitar consulta:
+* RF_06 = Aceitar consulta:
 O software seleciona o médico mais adequado para realizar a chamada podendo aceitar ou recusar a consulta, caso recuse, o software solicita outro médico
-* RF7 = Chamada de emergência:
+* RF_07 = Chamada de emergência:
 O paciente pode fazer uma chamada de emergência direta para o SAMU, caso haja um usuário médico próximo do local da chamada, também será notificado
-* RF8 = Avaliar paciente:
+* RF_08 = Avaliar paciente:
 Após uma consulta, o médico pode avaliar o paciente, a avaliação é salva no perfil do paciente e pode ser vista por outros médicos
-* RF9 = Avaliar médico
+* RF_09 = Avaliar médico
 Após uma consulta, o paciente pode avaliar o médico, a avaliação é salva no perfil do médico e pode ser vista por outros pacientes
-* RF10 = Denunciar médico
+* RF_10 = Denunciar médico
 Após uma consulta, o paciente pode denunciar o médico para os administradores, requisitando um texto de justificativa com o relato
-* RF11 = Denunciar paciente
+* RF_11 = Denunciar paciente
 Após uma consulta, o médico pode denunciar o paciente para os administradores, requisitando um texto de justificativa com o relato
 
 ## Requisitos Não Funcionais:
