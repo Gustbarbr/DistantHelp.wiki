@@ -9,7 +9,7 @@
 * RF_08 = O sistema deve permitir que o médico faça uma denúncia em relação ao paciente e vice-versa;
 * RF_09 = O sistema deve fornecer o boleto ao cliente, caso o cliente escolha realizar o pagamento após a consulta;<br>
 * RF_10 = O sistema deve enviar o dinheiro até o profissional selecionado para o cliente;<br>
-* RF_11 = O sistema deve fazer a requisição ao banco para o débito automático, caso o cliente escolha realizar o pagamento de forma automática;<br>
+* RF_11 = O sistema deve fazer a requisição ao banco para o débito automático, caso o cliente escolha realizar o pagamento de forma automática.<br>
 
 ## Requisitos Não Funcionais:
 >### Requisitos Não Funcionais de Qualidade:
