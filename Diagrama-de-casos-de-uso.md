@@ -1,4 +1,4 @@
-![casosdeuso drawio (2)](https://github.com/Gustbarbr/DistantHelp/assets/114040568/001b7bf6-7590-49a2-b9e4-347df6e2cbb2)
+![aaaaa drawio](https://github.com/Gustbarbr/DistantHelp/assets/114040568/d49dc998-100a-4c6a-90ba-821cfb1ba515)
 
 * Tabela de Rastreabilidade
 
