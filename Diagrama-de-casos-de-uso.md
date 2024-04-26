@@ -4,5 +4,6 @@
 
 | Requisitos  | Casos de Uso |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| RF_01  | UC-01  |
+| RF_02  | UC-02  |
+| RF_03, RF_04 | UC-03 |
