@@ -2,7 +2,7 @@
 
 * Tabela de Rastreabilidade
 
-| First Header  | Second Header |
+| Requisitos  | Casos de Uso |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
