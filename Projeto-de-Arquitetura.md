@@ -1,1 +1,1 @@
-![projarquitetura](https://github.com/Gustbarbr/DistantHelp/assets/114040568/25f4abb8-857f-444d-b730-2b1c60ce36f7)
+![projarquitetura drawio](https://github.com/Gustbarbr/DistantHelp/assets/114040568/223e3398-86c5-421b-ab6e-507b0c9ee22e)
